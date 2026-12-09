@@ -5,7 +5,7 @@ opérations (créditer, débiter). Une transaction garantit qu'elles réussissen
 ensemble ou qu'aucune n'est enregistrée.
 
 ## Lancer le code
-python sql_virement_transaction.py
+python fichier_2.py
 
 Aucune installation nécessaire : seul le module `sqlite3` de la bibliothèque
 standard de Python est utilisé.
